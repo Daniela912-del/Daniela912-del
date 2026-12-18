@@ -1,137 +1,210 @@
 <div align="center">
 
-  <h1>Daniela Menezes Guimarães</h1>
+# 💙 Daniela Menezes Guimarães
 
-  <h3>Analista de Sistemas Júnior • Desenvolvedora Java Júnior</h3>
+### Analista de Sistemas Júnior • Desenvolvedora Java Júnior
 
-  <p>
-    <a href="https://git.io/typing-svg">
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1500&color=2563EB&center=true&vCenter=true&width=750&lines=Analista+de+Sistemas+J%C3%BAnior;Desenvolvedora+Java+J%C3%BAnior;Java+%7C+Spring+Boot+%7C+PostgreSQL;APIs+REST+%7C+SQL+%7C+Modelagem+de+Dados;Transformando+problemas+em+solu%C3%A7%C3%B5es" alt="Typing SVG" />
-    </a>
-  </p>
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1500&color=2563EB&center=true&vCenter=true&width=750&lines=Analista+de+Sistemas+J%C3%BAnior;Desenvolvedora+Java+J%C3%BAnior;Java+%7C+Spring+Boot+%7C+PostgreSQL;Docker+%7C+APIs+REST+%7C+SQL;Transformando+problemas+em+solu%C3%A7%C3%B5es" alt="Apresentação profissional animada"/>
+</a>
 
-  <p>
-    <a href="https://www.linkedin.com/in/danielamenezesguimar%C3%A3es/" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    &nbsp;
-    <a href="https://portfolio-daniela-weld.vercel.app/" target="_blank">
-      <img src="https://img.shields.io/badge/Portfólio-1E293B?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" />
-    </a>
-  </p>
+<br><br>
+
+<a href="https://www.linkedin.com/in/danielamenezesguimar%C3%A3es/">
+  <img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+
+<a href="https://portfolio-daniela-weld.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfólio-1E293B?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio"/>
+</a>
+
+<a href="https://github.com/Daniela912-del">
+  <img src="https://img.shields.io/badge/GitHub-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
 
 </div>
 
 ---
 
-## 💙 Sobre
+## 💙 Sobre Mim
 
-Sou Tecnóloga em Análise e Desenvolvimento de Sistemas (ADS) com interesse em desenvolvimento de software, análise de sistemas e banco de dados.
+Sou Tecnóloga em **Análise e Desenvolvimento de Sistemas (ADS)**, com foco em desenvolvimento Back-end Java, análise de sistemas e banco de dados.
 
-Gosto de entender regras de negócio, organizar requisitos e transformar necessidades em soluções funcionais. Atualmente desenvolvo projetos utilizando Java, PostgreSQL, SQL e APIs REST, fortalecendo conhecimentos em Programação Orientada a Objetos, modelagem de dados e boas práticas de desenvolvimento.
+Tenho interesse em compreender regras de negócio, analisar requisitos e transformar necessidades em soluções tecnológicas funcionais.
 
-Busco oportunidades como **Analista de Sistemas Júnior**, **Desenvolvedora Java Júnior** ou **Desenvolvedora Back-End Júnior**, contribuindo com aprendizado constante, atenção aos detalhes e evolução técnica.
+Desenvolvo projetos pessoais utilizando **Java, Spring Boot, PostgreSQL, SQL, APIs REST e Docker**, aplicando princípios de Programação Orientada a Objetos, modelagem de dados, integração de sistemas e boas práticas de desenvolvimento.
 
----
+Também possuo conhecimentos em desenvolvimento Front-end, utilizando HTML, CSS, JavaScript, TypeScript e React.
 
-## 💼 Experiência Profissional
+Minha trajetória profissional inclui experiência na área da saúde, que contribuiu para desenvolver organização, responsabilidade, comunicação e capacidade de resolução de problemas.
 
-Antes da minha transição para a área de tecnologia, atuei como Técnica de Enfermagem, experiência que contribuiu para o desenvolvimento de competências que aplico diariamente em estudos e projetos de software.
+🎯 **Objetivo profissional:**
 
-Durante essa trajetória, desenvolvi habilidades como:
+Busco oportunidades como:
 
-- Organização e atenção aos detalhes
-- Registro e controle de informações
-- Cumprimento de processos e procedimentos
-- Trabalho em equipe multidisciplinar
-- Comunicação clara com diferentes perfis de pessoas
-- Resolução de problemas sob pressão
-- Responsabilidade e compromisso com resultados
-
-Acredito que essa vivência fortaleceu minha capacidade de compreender necessidades, analisar cenários e construir soluções com mais foco no usuário e nos processos do negócio.
+- Analista de Sistemas Júnior
+- Desenvolvedora Java Júnior
+- Desenvolvedora Back-End Júnior
+- Trainee em Tecnologia
 
 ---
 
-## 🛠️ Tecnologias
+# 🛠️ Tecnologias e Ferramentas
 
-### Back-end
+### ☕ Back-end
 
 ![Java](https://img.shields.io/badge/Java-2563EB?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-2563EB?style=flat-square&logo=springboot&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-2563EB?style=flat-square&logo=node.js&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-2563EB?style=flat-square&logo=nodedotjs&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-2563EB?style=flat-square)
 
-### Banco de Dados
+### 🐘 Banco de Dados
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-2563EB?style=flat-square&logo=postgresql&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-2563EB?style=flat-square&logo=databricks&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2563EB?style=flat-square&logo=prisma&logoColor=white)
 
-### Front-end
+### 🌐 Front-end
 
 ![HTML5](https://img.shields.io/badge/HTML5-2563EB?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-2563EB?style=flat-square&logo=css3&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-2563EB?style=flat-square&logo=css&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-2563EB?style=flat-square&logo=javascript&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-2563EB?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-2563EB?style=flat-square&logo=react&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-2563EB?style=flat-square&logo=bootstrap&logoColor=white)
 
-### Ferramentas
+### 🐳 Containers e DevOps
+
+![Docker](https://img.shields.io/badge/Docker-2563EB?style=flat-square&logo=docker&logoColor=white)
+
+**Conhecimentos:**
+- Docker
+- Containerização de aplicações
+- Configuração de ambientes de desenvolvimento
+- Organização de ambientes de execução
+
+### ⚙️ Ferramentas
 
 ![Git](https://img.shields.io/badge/Git-2563EB?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-2563EB?style=flat-square&logo=github&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-2563EB?style=flat-square&logo=postman&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-2563EB?style=flat-square&logo=visualstudiocode&logoColor=white)
 
 ---
 
-## 🚀 Projetos Pessoais em Destaque
+# 🚀 Projetos Pessoais em Destaque
 
-> 💡 Além da formação acadêmica e dos estudos contínuos, mantenho projetos pessoais que desenvolvo de forma independente para aplicar conceitos aprendidos, explorar novas tecnologias e fortalecer meu portfólio profissional.
+> 💡 Projetos autorais desenvolvidos para aplicar conhecimentos técnicos, explorar novas tecnologias e construir soluções que fortalecem meu portfólio profissional.
 
 ---
 
-### ⚖️ Site Institucional para Escritório de Advocacia
+## ✉️ Sistema de Envio de Cupons Promocionais
 
-<p align="center">
-  <a href="https://escritorio-advocacia-html-css.vercel.app/" target="_blank">
-    <img src="https://github.com/user-attachments/assets/e9b4ce0d-f76d-47bc-8cca-7aa487e7cfd3" width="450" alt="Site Institucional para Escritório de Advocacia">
-  </a>
-</p>
+### ☕ Java | Spring Boot | PostgreSQL | Docker
 
-Projeto pessoal autoral desenvolvido do zero para compor meu portfólio, simulando o site institucional de um escritório de advocacia com foco em responsividade, organização visual e experiência do usuário.
+**💻 Projeto Full Stack**
 
-✅ Status: Concluído.
+✅ **Status: Concluído**
 
-> 💡 Projeto idealizado, estruturado e desenvolvido integralmente por mim como forma de praticar desenvolvimento Front-end e criação de interfaces profissionais.
+Aplicação desenvolvida em Java com Spring Boot para gerenciamento de clientes, cupons promocionais e registro de envios.
+
+O sistema integra interface web, API REST, autenticação de usuários e persistência de dados com PostgreSQL.
+
+O projeto também utiliza Docker para containerização da aplicação, contribuindo para a organização e configuração do ambiente de execução.
+
+### 🚀 Funcionalidades
+
+- Gerenciamento de clientes
+- Cadastro de cupons promocionais
+- Registro de envios
+- API REST
+- Autenticação de usuários
+- Interface web
+- Integração com PostgreSQL
+- Containerização com Docker
+
+### 🧠 Competências desenvolvidas
+
+- Programação Orientada a Objetos (POO)
+- Interfaces e polimorfismo
+- Records e expressões Lambda
+- Encapsulamento
+- Desenvolvimento Back-end
+- Desenvolvimento de APIs REST
+- Persistência de dados
+- Integração entre Front-end e Back-end
+- Containerização de aplicações com Docker
+- Organização de código
+- Boas práticas de desenvolvimento
+
+### 🛠️ Tecnologias
+
+![Java](https://img.shields.io/badge/Java-2563EB?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-2563EB?style=flat-square&logo=springboot&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-2563EB?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2563EB?style=flat-square&logo=docker&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-2563EB?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-2563EB?style=flat-square&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-2563EB?style=flat-square&logo=javascript&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-2563EB?style=flat-square)
+
+🔗 **[Acessar Repositório](https://github.com/Daniela912-del/Java-envio-de-cupons)**
+
+---
+
+## ⚖️ Site Institucional para Escritório de Advocacia
+
+<div align="center">
+
+<a href="https://escritorio-advocacia-html-css.vercel.app/">
+  <img src="https://github.com/user-attachments/assets/e9b4ce0d-f76d-47bc-8cca-7aa487e7cfd3" width="450" alt="Site Institucional para Escritório de Advocacia"/>
+</a>
+
+</div>
+
+✅ **Status: Concluído**
+
+Projeto pessoal desenvolvido do zero para simular o site institucional de um escritório de advocacia.
+
+A aplicação apresenta uma interface organizada, responsiva e voltada à experiência do usuário.
 
 **Competências desenvolvidas:**
+
 - HTML5 semântico
 - CSS3
-- Design Responsivo
-- Estruturação de Layouts
-- Organização de Código Front-end
+- Design responsivo
+- Estruturação de layouts
+- Organização de código Front-end
 
-**Tecnologias:**  
+**Tecnologias:**
+
 ![HTML5](https://img.shields.io/badge/HTML5-2563EB?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-2563EB?style=flat-square&logo=css3&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-2563EB?style=flat-square&logo=css&logoColor=white)
 
-🌐 **Deploy:** https://escritorio-advocacia-html-css.vercel.app/  
-🔗 **Repositório:** https://github.com/Daniela912-del/escritorio-advocacia-html-css
+🌐 **[Visualizar Projeto](https://escritorio-advocacia-html-css.vercel.app/)**
+
+🔗 **[Repositório GitHub](https://github.com/Daniela912-del/escritorio-advocacia-html-css)**
 
 ---
 
-### 🏡 Site para Casa de Repouso
+## 🏡 Site para Casa de Repouso
 
-<p align="center">
-  <a href="https://site-para-casa-de-repouso.vercel.app/" target="_blank">
-    <img src="https://github.com/user-attachments/assets/0f6f25b3-30c4-4e27-b67f-cfe51c38713b" width="500" alt="Site para Casa de Repouso">
-  </a>
-</p>
+<div align="center">
 
-Projeto pessoal autoral desenvolvido para apresentar os serviços e informações de uma casa de repouso por meio de uma interface moderna, acessível e responsiva.
+<a href="https://site-para-casa-de-repouso.vercel.app/">
+  <img src="https://github.com/user-attachments/assets/0f6f25b3-30c4-4e27-b67f-cfe51c38713b" width="500" alt="Site para Casa de Repouso"/>
+</a>
 
-✅ Status: Concluído.
+</div>
 
-> 💡 Projeto idealizado e desenvolvido por mim para praticar HTML, CSS, Bootstrap e construção de interfaces voltadas para necessidades reais.
+✅ **Status: Concluído**
+
+Projeto autoral desenvolvido para apresentar serviços e informações de uma casa de repouso.
+
+O site apresenta uma interface moderna, acessível e responsiva, priorizando organização das informações e facilidade de navegação.
 
 **Competências desenvolvidas:**
+
 - HTML5 semântico
 - CSS3
 - Bootstrap
@@ -139,174 +212,225 @@ Projeto pessoal autoral desenvolvido para apresentar os serviços e informaçõe
 - Estruturação de páginas web
 - Organização de código Front-end
 
-**Tecnologias:**  
+**Tecnologias:**
+
 ![HTML5](https://img.shields.io/badge/HTML5-2563EB?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-2563EB?style=flat-square&logo=css3&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-2563EB?style=flat-square&logo=css&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-2563EB?style=flat-square&logo=bootstrap&logoColor=white)
 
-🌐 **Deploy:** https://site-para-casa-de-repouso.vercel.app/  
-🔗 **Repositório:** https://github.com/Daniela912-del/Site-para-casa-de-repouso
+🌐 **[Visualizar Projeto](https://site-para-casa-de-repouso.vercel.app/)**
+
+🔗 **[Repositório GitHub](https://github.com/Daniela912-del/Site-para-casa-de-repouso)**
 
 ---
 
-### 🍴 Cardápio Digital Interativo - Graniatta Café ☕
+## ☕ Cardápio Digital Interativo | Graniatta Café
 
-<p align="center">
-  <a href="https://cardpiodigira.vercel.app/" target="_blank">
-    <img src="https://github.com/user-attachments/assets/be5f17c0-e8f9-43f1-85c1-534f59bf2b03" width="450" alt="cafe">
-  </a>
-</p>
+<div align="center">
 
-Projeto pessoal autoral desenvolvido para simular o cardápio digital de uma cafeteria, com foco em responsividade, experiência do usuário e navegação intuitiva.
+<a href="https://cardpiodigira.vercel.app/">
+  <img src="https://github.com/user-attachments/assets/be5f17c0-e8f9-43f1-85c1-534f59bf2b03" width="450" alt="Cardápio Digital Graniatta Café"/>
+</a>
 
-✅ Status: Concluído.
+</div>
 
-> 💡 Projeto criado e desenvolvido por mim para praticar desenvolvimento Front-end, componentização, organização visual e construção de interfaces modernas.
+✅ **Status: Concluído**
+
+Aplicação desenvolvida para simular um cardápio digital interativo de cafeteria.
+
+O projeto prioriza navegação intuitiva, responsividade, componentização e experiência do usuário.
 
 **Competências desenvolvidas:**
+
 - React
 - Componentização
 - Responsividade
 - Experiência do Usuário (UX)
 - Desenvolvimento Front-end
+- Organização de componentes
 
-**Tecnologias:**  
+**Tecnologias:**
+
 ![React](https://img.shields.io/badge/React-2563EB?style=flat-square&logo=react&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-2563EB?style=flat-square&logo=javascript&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-2563EB?style=flat-square&logo=bootstrap&logoColor=white)
 
-🌐 **Deploy:** https://cardpiodigira.vercel.app/  
-🔗 **Repositório:** https://github.com/Daniela912-del/Card-pio-_digital_interativo-
+🌐 **[Visualizar Projeto](https://cardpiodigira.vercel.app/)**
+
+🔗 **[Repositório GitHub](https://github.com/Daniela912-del/Card-pio-_digital_interativo-)**
 
 ---
 
-### 🔗 URL Shortener
+## 🔗 URL Shortener | API de Encurtamento de URLs
 
-Projeto pessoal desenvolvido para criação de uma API REST de encurtamento e gerenciamento de URLs, fortalecendo conhecimentos em desenvolvimento Back-end e integração com banco de dados.
+✅ **Status: Concluído**
 
-✅ Status: Concluído.
+Projeto Back-end desenvolvido para criação e gerenciamento de URLs encurtadas por meio de uma API REST.
 
-> 💡 Projeto desenvolvido por mim para praticar criação de APIs, persistência de dados e arquitetura Back-end.
+A aplicação utiliza Node.js, TypeScript, Fastify, Prisma e PostgreSQL.
 
 **Competências desenvolvidas:**
+
 - Desenvolvimento de APIs REST
 - Arquitetura Back-end
-- Modelagem de Dados
-- Integração com Banco de Dados
+- Modelagem de dados
+- Integração com PostgreSQL
+- Persistência de dados
 - TypeScript
 
-**Tecnologias:**  
-![Node.js](https://img.shields.io/badge/Node.js-2563EB?style=flat-square&logo=node.js&logoColor=white)
+**Tecnologias:**
+
+![Node.js](https://img.shields.io/badge/Node.js-2563EB?style=flat-square&logo=nodedotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-2563EB?style=flat-square&logo=typescript&logoColor=white)
 ![Fastify](https://img.shields.io/badge/Fastify-2563EB?style=flat-square&logo=fastify&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2563EB?style=flat-square&logo=prisma&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-2563EB?style=flat-square&logo=postgresql&logoColor=white)
 
-🔗 **Repositório:** https://github.com/Daniela912-del/url-shortener
+🔗 **[Repositório GitHub](https://github.com/Daniela912-del/url-shortener)**
 
 ---
 
-### 🍽️ Sistema de Reserva de Mesas
+## 🍽️ Sistema de Reserva de Mesas
 
-Projeto pessoal em desenvolvimento desenvolvido em Java 27 para simular reservas de mesas em restaurantes por meio de uma interface gráfica construída com Swing.
+🚧 **Status: Em desenvolvimento**
 
-🚧 Status: Em desenvolvimento.
+Projeto pessoal desenvolvido em Java com Swing para simular o gerenciamento de reservas de mesas em restaurantes.
 
-> 💡 Projeto autoral criado para praticar Programação Orientada a Objetos, interfaces e desenvolvimento de aplicações desktop com Java.
+O sistema tem como objetivo aplicar conceitos de Programação Orientada a Objetos e desenvolvimento de interfaces gráficas para aplicações desktop.
 
 **Competências desenvolvidas:**
+
 - Programação Orientada a Objetos (POO)
 - Interfaces
 - Encapsulamento
-- Classes e Objetos
+- Classes e objetos
 - Eventos com Java Swing
-- Desenvolvimento de Interface Gráfica
+- Desenvolvimento de interfaces gráficas
 
-**Tecnologias:**  
-![Java 27](https://img.shields.io/badge/Java_27-2563EB?style=flat-square&logo=openjdk&logoColor=white)
-![Swing](https://img.shields.io/badge/Swing-2563EB?style=flat-square&logo=java&logoColor=white)
+**Tecnologias:**
+
+![Java](https://img.shields.io/badge/Java-2563EB?style=flat-square&logo=openjdk&logoColor=white)
+![Java Swing](https://img.shields.io/badge/Java_Swing-2563EB?style=flat-square)
 ![Git](https://img.shields.io/badge/Git-2563EB?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-2563EB?style=flat-square&logo=github&logoColor=white)
 
-🔗 **Repositório:** https://github.com/Daniela912-del/Sistema-de-Reserva-de-Mesas
+🔗 **[Repositório GitHub](https://github.com/Daniela912-del/Sistema-de-Reserva-de-Mesas)**
 
 ---
 
-### ✉️ Sistema de Envio de Cupons
+# 📌 Competências Profissionais
 
-Projeto pessoal em desenvolvimento desenvolvido em Java para praticar Programação Orientada a Objetos, interfaces, polimorfismo, records e organização de código.
+### 💻 Desenvolvimento de Software
 
-🚧 Status: Em desenvolvimento.
-
-> 💡 Projeto autoral criado para fortalecer conceitos avançados de orientação a objetos e modelagem de software.
-
-**Competências desenvolvidas:**
 - Programação Orientada a Objetos (POO)
-- Interfaces
-- Polimorfismo
-- Records
-- Encapsulamento
-
-**Tecnologias:**  
-![Java](https://img.shields.io/badge/Java-2563EB?style=flat-square&logo=openjdk&logoColor=white)
-![Interfaces](https://img.shields.io/badge/Interfaces-2563EB?style=flat-square)
-![Polimorfismo](https://img.shields.io/badge/Polimorfismo-2563EB?style=flat-square)
-![Records](https://img.shields.io/badge/Records-2563EB?style=flat-square)
-
-🔗 **Repositório:** https://github.com/Daniela912-del/Java-envio-de-cupons
-
----
-
-## 📌 Competências
-
-- Análise de Sistemas
-- Levantamento de Requisitos
-- Modelagem de Dados
-- Documentação Funcional
-- Regras de Negócio
-- SQL
-- PostgreSQL
-- APIs REST
-- Integração de Sistemas
-- Programação Orientada a Objetos (POO)
-- Git e GitHub
-
----
-
-## 📚 Atualmente Aprimorando
-
 - Java
 - Spring Boot
-- PostgreSQL
-- SQL
 - APIs REST
-- Modelagem de Dados
-- Padrões de Projeto
-- Boas Práticas de Desenvolvimento
+- SQL
+- PostgreSQL
+- Integração de Sistemas
+- Docker
+- Containerização de aplicações
+- Git e GitHub
+- Desenvolvimento Back-end
+
+### 📊 Análise de Sistemas
+
+- Levantamento de requisitos
+- Análise de regras de negócio
+- Modelagem de dados
+- Documentação funcional
+- Organização de processos
+- Análise e resolução de problemas
+
+### 🤝 Competências Comportamentais
+
+- Organização
+- Atenção aos detalhes
+- Comunicação clara
+- Trabalho em equipe
+- Responsabilidade
+- Adaptabilidade
+- Aprendizado contínuo
 
 ---
 
-## 🎓 Formação
+# 💼 Experiência Profissional
+
+### Técnica de Enfermagem | Experiência anterior
+
+Antes da transição para a área de tecnologia, atuei como Técnica de Enfermagem.
+
+Essa experiência contribuiu para desenvolver competências comportamentais importantes que aplico atualmente em estudos e projetos de software.
+
+**Habilidades desenvolvidas:**
+
+- Organização e atenção aos detalhes
+- Registro e controle de informações
+- Cumprimento de processos e procedimentos
+- Trabalho em equipe multidisciplinar
+- Comunicação com diferentes perfis de pessoas
+- Resolução de problemas sob pressão
+- Responsabilidade e compromisso com resultados
+
+Essa trajetória fortaleceu minha capacidade de compreender necessidades, analisar cenários e desenvolver soluções com foco nas pessoas e nos processos.
+
+---
+
+# 🎓 Formação Acadêmica
 
 ### 🎓 Tecnóloga em Análise e Desenvolvimento de Sistemas
 
-**Anhanguera**
+**Instituição: Anhanguera**
 
-Formação voltada para desenvolvimento de software, banco de dados, análise de requisitos, modelagem de sistemas, programação orientada a objetos e desenvolvimento web.
+Formação voltada para:
+
+- Desenvolvimento de Software
+- Análise de Sistemas
+- Banco de Dados
+- Engenharia de Software
+- Programação Orientada a Objetos
+- Desenvolvimento Web
+- Modelagem de Sistemas
+- Levantamento de Requisitos
 
 ---
+
+# 📜 Capacitação Profissional
 
 ### 💼 Aceleração Randstad | Service Desk
 
 **DIO + Randstad**
 
-Capacitação focada em suporte técnico, atendimento ao usuário e fundamentos de tecnologia da informação.
+Capacitação focada em:
+
+- Suporte técnico
+- Atendimento ao usuário
+- Fundamentos de Tecnologia da Informação
+- Resolução de problemas
+- Comunicação profissional
 
 ---
 
-## 🎯 Objetivo
+# 📚 Atualmente Aprimorando
 
-Atuar como:
+- ☕ Java
+- 🍃 Spring Boot
+- 🐘 PostgreSQL
+- 🐳 Docker
+- 🗃️ SQL
+- 🔗 APIs REST
+- 📊 Modelagem de Dados
+- 🧩 Padrões de Projeto
+- 🛠️ Boas Práticas de Desenvolvimento
+- 🏗️ Arquitetura de Software
+- ⚙️ Integração de Sistemas
+
+---
+
+# 🎯 Objetivo Profissional
+
+Busco minha oportunidade na área de Tecnologia da Informação, especialmente nas seguintes posições:
 
 ✅ Analista de Sistemas Júnior
 
@@ -316,12 +440,24 @@ Atuar como:
 
 ✅ Trainee em Tecnologia
 
+Meu objetivo é contribuir para o desenvolvimento de soluções tecnológicas, aplicando conhecimentos técnicos, capacidade analítica e aprendizado contínuo.
+
 ---
 
 <div align="center">
 
-### 💙 Java • Spring Boot • PostgreSQL • Análise de Sistemas
+### 💙 Java • Spring Boot • PostgreSQL • Docker
+
+**Desenvolvimento Back-end | Análise de Sistemas | Banco de Dados**
 
 *"Tecnologia não é apenas código. É entender problemas, organizar soluções e gerar valor para as pessoas."*
 
-</div>
+<br>
+
+<a href="https://www.linkedin.com/in/danielamenezesguimar%C3%A3es/">
+  <img src="https://img.shields.io/badge/Conecte--se_comigo_no_LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+
+<br><br>
+
+💙 **Obrigada pela visita ao meu perfil!**

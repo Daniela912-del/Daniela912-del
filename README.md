@@ -172,7 +172,7 @@ A aplicação utiliza Docker para containerização e foi disponibilizada na pla
 
 - Programação Orientada a Objetos (POO)
 - Interfaces e polimorfismo
-- Records e expressões Lambda
+- Records e expressões lambda
 - Encapsulamento
 - Desenvolvimento Back-end
 - Construção de APIs REST
@@ -215,6 +215,14 @@ A aplicação utiliza Docker para containerização e foi disponibilizada na pla
 
 <br><br>
 
+<a href="https://github.com/user-attachments/assets/74079fbc-d459-4a47-87bb-65308c847845">
+  <img src="https://github.com/user-attachments/assets/74079fbc-d459-4a47-87bb-65308c847845"
+       width="850"
+       alt="Sistema de Reserva de Mesas - Segunda tela"/>
+</a>
+
+<br><br>
+
 <a href="https://sistema-de-reserva-de-mesas-ulfq.vercel.app/">
   <img src="https://img.shields.io/badge/ACESSAR_APLICAÇÃO-2563EB?style=for-the-badge&logo=vercel&logoColor=white"
        alt="Acessar aplicação"/>
@@ -229,11 +237,11 @@ A aplicação utiliza Docker para containerização e foi disponibilizada na pla
 
 ### 📌 Sobre o Projeto
 
-Sistema web desenvolvido para o restaurante italiano Bella Massa, com o objetivo de oferecer uma experiência de solicitação de reservas de mesas.
+Sistema web desenvolvido para o restaurante italiano Bella Massa, com o objetivo de facilitar a solicitação de reservas de mesas.
 
 A aplicação utiliza Java, Spring Boot e PostgreSQL, com Docker para containerização e tecnologias web para a interface.
 
-O projeto reúne apresentação do restaurante, informações de funcionamento e formulário de reserva com seleção de data e horário.
+O projeto reúne a apresentação do restaurante, informações de funcionamento e um formulário de reserva com seleção de data e horário.
 
 ### 🚀 Funcionalidades
 
@@ -280,7 +288,7 @@ O projeto reúne apresentação do restaurante, informações de funcionamento e
 
 <br><br>
 
-<a href="https://github.com/Daniela912-del/url-shortener">
+<a href="https://github.com/Daniela912-del/fastify-url-shortener">
   <img src="https://img.shields.io/badge/VER_CÓDIGO_NO_GITHUB-1E293B?style=for-the-badge&logo=github&logoColor=white"
        alt="Repositório GitHub"/>
 </a>
@@ -358,7 +366,7 @@ O objetivo foi aplicar conhecimentos de arquitetura Back-end, modelagem e persis
 
 Aplicação desenvolvida para simular um cardápio digital interativo de cafeteria.
 
-O projeto utiliza React para construção de uma interface baseada em componentes reutilizáveis.
+O projeto utiliza React para a construção de uma interface baseada em componentes reutilizáveis.
 
 A aplicação prioriza navegação intuitiva, responsividade e experiência do usuário.
 
@@ -368,7 +376,7 @@ A aplicação prioriza navegação intuitiva, responsividade e experiência do u
 - JavaScript
 - Componentização
 - Responsividade
-- Experiência do Usuário (UX)
+- Experiência do usuário (UX)
 - Desenvolvimento Front-end
 - Organização de componentes
 

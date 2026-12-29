@@ -124,18 +124,18 @@ Meu objetivo é contribuir para o desenvolvimento de soluções tecnológicas, a
 ### 🖥️ Demonstração do Sistema
 
 <a href="https://envio-cupons-production.up.railway.app/">
-  <img src="https://github.com/user-attachments/assets/65b0ca6c-742c-41c4-b2f0-fd6ddaf26ac6"
+
+
+
+  <img src="https://github.com/user-attachments/assets/f55ea977-1d73-4134-b1af-1349747223aa" 
        width="850"
        alt="Sistema de Envio de Cupons - Primeira tela"/>
 </a>
 
 <br><br>
 
-<img src="https://github.com/user-attachments/assets/3e5fe40e-8753-441b-9669-bd6894794990"
-     width="850"
-     alt="Sistema de Envio de Cupons - Segunda tela"/>
 
-<br><br>
+
 
 <a href="https://envio-cupons-production.up.railway.app/">
   <img src="https://img.shields.io/badge/ACESSAR_APLICAÇÃO-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"
